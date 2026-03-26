@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: device-gateway
+  datasource:
+    url: jdbc:postgresql://localhost:5432/device_gateway
+    username: postgres
+    password: postgres
+  thymeleaf:
+    cache: false
+  flyway:
+    enabled: true
+
+gateway:
+  runtime:
+    flush-batch-size: 100
+    flush-interval-ms: 1000
+    reconnect-delay-ms: 5000

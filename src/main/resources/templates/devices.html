@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Devices</title></head>
+<body>
+<h1>Devices</h1>
+<table>
+    <tr><th>ID</th><th>Name</th><th>Protocol</th></tr>
+    <tr th:each="device : ${devices}">
+        <td th:text="${device.id}"></td>
+        <td th:text="${device.name}"></td>
+        <td th:text="${device.protocolType}"></td>
+    </tr>
+</table>
+</body>
+</html>

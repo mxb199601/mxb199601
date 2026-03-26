@@ -1,0 +1,11 @@
+spring:
+  config:
+    activate:
+      on-profile: local
+  datasource:
+    url: jdbc:postgresql://localhost:5432/device_gateway
+    username: postgres
+    password: postgres
+logging:
+  level:
+    com.example.gateway: info
